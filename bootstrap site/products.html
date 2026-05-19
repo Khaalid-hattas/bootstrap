@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>District Kicks Products</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #111;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Navbar */
+
+        .navbar {
+            background: #000;
+        }
+
+        .navbar-brand {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #0d6efd !important;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin-left: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #0d6efd !important;
+        }
+
+        /* Hero */
+
+        .products-hero {
+            height: 40vh;
+            background: linear-gradient(135deg, #0d6efd, #000);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .products-hero h1 {
+            font-size: 4rem;
+            font-weight: bold;
+        }
+
+        .products-hero p {
+            font-size: 1.2rem;
+        }
+
+        /* Products */
+
+        .products-section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        .product-card {
+            background: #1c1c1c;
+            border: none;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: 0.4s;
+            height: 100%;
+            animation: slideUp 1s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 15px 30px rgba(13, 110, 253, 0.4);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            text-align: center;
+        }
+
+        .card-title {
+            margin: 15px 0;
+            font-size: 1.1rem;
+            color: white;
+        }
+
+        .price {
+            color: #0d6efd;
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .btn-cart {
+            border-radius: 30px;
+            padding: 10px 25px;
+            transition: 0.3s;
+        }
+
+        .btn-cart:hover {
+            transform: scale(1.08);
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                District Kicks
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="products.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="products-hero">
+
+        <div class="container">
+
+            <h1>Our Sneaker Collection</h1>
+
+            <p>
+                Explore the latest heat from District Kicks
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Products -->
+
+    <section class="products-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Featured Sneakers
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Product Cards -->
+
+                <!-- 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="penny1lester.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air Penny 1 "Lester Middle Sxhool"</h5>
+                            <p class="price">R4799.99</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="penny2nikexstussy.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air x "stussy" penny 2 "vivid green"</h5>
+                            <p class="price">R5500.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="speedturfpittsburg.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air Speedturf "pittsburg"</h5>
+                            <p class="price">R3499.99</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="AirGarnett.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air Garnett 3 "metallic white"</h5>
+                            <p class="price">R5299.99</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="cb94.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air CB94 "BLACK"</h5>
+                            <p class="price">R4500.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="nikeairmaxpillar.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air Max "Pillar 2024"</h5>
+                            <p class="price">R3300.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="nikepenny2wheatgold.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike penny 2 "wheat gold"</h5>
+                            <p class="price">R6700.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="nikepenny1pennystory.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air Penny 1 "Penny Story"</h5>
+                            <p class="price">R3600.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="nikefoampositepinegreen.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air Foamposite one pro "pine greens" </h5>
+                            <p class="price">R4500.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="diamondturfemeraldgreen.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike diamond turf "emerald green"</h5>
+                            <p class="price">R5500.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="nikeairuptempoteal.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike air Uptempo "white teal"</h5>
+                            <p class="price">R3800.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="nikep6000.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike P6000 "black"</h5>
+                            <p class="price">R2599.00</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 13 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="foampositetotalmax.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike Air foamposite "totalmax"</h5>
+                            <p class="price">R5999.99</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 14 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="nikecb34.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Nike cb34 'metallic black"</h5>
+                            <p class="price"></p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 15 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card product-card">
+                        <img src="jordan14bearcats.jpg" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Jordan Retro 14's "cinncinatti bearcats"</h5>
+                            <p class="price">R6499.99</p>
+                            <button class="btn btn-primary btn-cart">
+                                <i class="bi bi-cart"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>
+            District Kicks est 2018| All Rights Reserved
+        </p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
